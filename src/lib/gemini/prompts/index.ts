@@ -1,0 +1,10 @@
+export { createSajuInterpretPrompt } from './sajuInterpret';
+export { createAcademicCounselingPrompt } from './academicCounseling';
+export { createCareerCounselingPrompt } from './careerCounseling';
+export { createRelationshipCounselingPrompt } from './relationshipCounseling';
+export { createMentalCounselingPrompt } from './mentalCounseling';
+export { createFamilyCounselingPrompt } from './familyCounseling';
+export { createComprehensiveCounselingPrompt } from './comprehensiveCounseling';
+export { createMBTIMatchPrompt } from './mbtiMatch';
+export { createPhysiognomyPrompt } from './physiognomy';
+export { createFengshuiPrompt } from './fengshui';
